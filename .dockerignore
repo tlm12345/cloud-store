@@ -1,0 +1,25 @@
+# Git
+.git
+.gitignore
+
+# 构建产物（不需要打包进镜像上下文）
+release
+target
+
+# 文档
+*.md
+docs/
+
+# IDE 配置
+.vscode
+.idea
+
+# CI/CD
+.workflow
+
+# 安装脚本（非 Docker 场景使用）
+install.sh
+install.bat
+
+# 许可证
+LICENSE
